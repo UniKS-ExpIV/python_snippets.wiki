@@ -6,6 +6,7 @@ Here we could write some more information about the modules that are available i
 
 ## Alexander Schrodt
 * AGE-ify an axis of a plot (nicer formatting)
+* creating and saving plots without any white borders
 
 ## Dana Bloß
 * peak finding (in sprectral data)
